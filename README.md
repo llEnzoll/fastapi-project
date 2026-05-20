@@ -121,9 +121,3 @@ bash pytest tests/test_users.py -v
 ## Тесты валидации
 
 bash pytest tests/test_validation.py -v 
-
----
-
-# Структура проекта
-
-text fastapi-project/ ├── app/ ├── alembic/ ├── tests/ ├── docker-compose.yml ├── requirements.txt ├── README.md ├── pytest.ini ├── run.py └── .env.example 
